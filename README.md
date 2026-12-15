@@ -1,7 +1,7 @@
 # jooservices/go-flickrdownloader
 
 [![CI](https://github.com/jooservices/go-flickrdownloader/actions/workflows/ci.yml/badge.svg?branch=develop)](https://github.com/jooservices/go-flickrdownloader/actions/workflows/ci.yml)
-[![Go Version](https://img.shields.io/badge/Go-1.25%2B-blue.svg)](https://go.dev/)
+[![Go Version](https://img.shields.io/badge/Go-1.26.12%2B-blue.svg)](https://go.dev/)
 [![GitHub Release](https://img.shields.io/github/v/release/jooservices/go-flickrdownloader?display_name=tag)](https://github.com/jooservices/go-flickrdownloader/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -48,7 +48,7 @@ $ flickrdownloader download -u https://www.flickr.com/photos/someuser/
 ## Requirements
 
 - A free Flickr API key: https://www.flickr.com/services/apps/create/apply/
-- Go 1.25+ only if you're building from source (not needed for the prebuilt binaries below)
+- Go 1.26.12+ only if you're building from source (not needed for the prebuilt binaries below)
 
 ## Install
 

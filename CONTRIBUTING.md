@@ -10,7 +10,7 @@ cd go-flickrdownloader
 go test -race ./...
 ```
 
-Go **1.25+** is required (see `go.mod`).
+Go **1.26.12+** is required (see `go.mod`).
 
 ## Tests
 
